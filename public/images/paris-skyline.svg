@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-label="Tour Eiffel et toits de Paris">
+  <circle cx="640" cy="46" r="26" fill="#c9a24b" opacity="0.9"/>
+  <g fill="#0e1830">
+    <rect x="0" y="178" width="760" height="42"/>
+    <path d="M40 178 L70 138 L110 138 L140 178 Z"/>
+    <path d="M150 178 L185 148 L235 148 L268 178 Z"/>
+    <path d="M500 178 L535 142 L585 142 L618 178 Z"/>
+    <path d="M628 178 L660 150 L712 150 L742 178 Z"/>
+  </g>
+  <g stroke="#c9a24b" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M380 22 L352 178"/>
+    <path d="M380 22 L408 178"/>
+    <path d="M362 108 Q380 92 398 108"/>
+    <path d="M352 178 Q380 138 408 178"/>
+    <path d="M366 66 L394 66"/>
+    <path d="M380 22 L380 8"/>
+  </g>
+  <g fill="#faf6ee">
+    <rect x="74" y="156" width="9" height="12"/><rect x="96" y="156" width="9" height="12"/>
+    <rect x="198" y="160" width="9" height="12"/><rect x="548" y="158" width="9" height="12"/>
+    <rect x="672" y="162" width="9" height="12"/>
+  </g>
+</svg>
