@@ -1,0 +1,1 @@
+{"dependencies":{"astro":"^7.5.1"},"description":"Guides touristiques — Île-de-France. Site Astro, données Supabase, courriels Resend.","name":"ile-de-france-guide","scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"1.0.0"}
